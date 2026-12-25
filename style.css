@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap');
+
+/* Page */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', sans-serif;
+  line-height: 1.6;
+  color: #14213D;
+  background: #FFFFFF;
+}
+header, main { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+nav { display: flex; flex-wrap: wrap; gap: 24px; padding: 20px 0; }
+h1 { font-size: 2.8rem; margin: 48px 0 8px; line-height: 1.2; }
+header p { font-size: 1.25rem; margin-top: 0; }
+
+/* Links */
+a { color: #0F6E78; }
+nav a { text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+
+/* Sections */
+section { padding: 40px 0; border-top: 1px solid #D9E0E7; }
+
+/* Projects */
+article { background: #F1F4F7; padding: 24px; margin-bottom: 24px; border-radius: 8px; }
+article h3 { margin-top: 0; }
+img { max-width: 100%; height: auto; }
+
+#contact a { margin-right: 20px; }
+
+h1 { margin-top: 24px; }
+section { padding: 24px 0; }
+h2 { margin-top: 8px; }
+h3 { margin-bottom: 4px; }
+h3 + p { margin-top: 0; }
+article img { display: block; width: 100%; border: 1px solid #D9E0E7; border-radius: 4px; }
+#contact { padding-bottom: 64px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 8px 0 24px; list-style: none; }
+.tags li { background: #F1F4F7; border: 1px solid #D9E0E7; border-radius: 4px; padding: 4px 12px; }
